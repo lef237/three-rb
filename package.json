@@ -29,7 +29,7 @@
     "three": "0.187.0"
   },
   "devDependencies": {
-    "playwright": "^1.65.1",
+    "playwright": "^1.65.2",
     "wrangler": "^4.165.0"
   }
 }
