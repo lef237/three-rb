@@ -24,8 +24,8 @@
   },
   "dependencies": {
     "@bjorn3/browser_wasi_shim": "0.4.2",
-    "@ruby/3.4-wasm-wasi": "2.10.1",
-    "@ruby/wasm-wasi": "2.10.1",
+    "@ruby/3.4-wasm-wasi": "2.11.1",
+    "@ruby/wasm-wasi": "2.11.1",
     "three": "0.187.0"
   },
   "devDependencies": {
